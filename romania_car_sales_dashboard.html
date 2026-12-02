@@ -364,7 +364,7 @@ body{font-family:var(--font-sans);background:var(--bg);color:var(--text);font-si
 
 <div class="hdr">
   <h1 id="appTitle">Romania New Car Registrations</h1>
-  <div class="sub" id="appSub">Top 50 brands · 2023 · 2024 · 2025 · Jan–Oct 2026 vs 2025</div>
+  <div class="sub" id="appSub">Top 50 brands · 2023 · 2024 · 2025 · Jan–Nov 2026 vs 2025</div>
 </div>
 
 <div class="ctrl">
@@ -381,7 +381,7 @@ body{font-family:var(--font-sans);background:var(--bg);color:var(--text);font-si
       <button class="pill" data-year="2023">2023</button>
       <button class="pill" data-year="2024">2024</button>
       <button class="pill active" data-year="2025">2025</button>
-      <button class="pill" data-year="2026">Jan–Oct 2026 vs 2025</button>
+      <button class="pill" data-year="2026">Jan–Nov 2026 vs 2025</button>
     </div>
   </div>
   <div class="cg">
@@ -493,7 +493,7 @@ body{font-family:var(--font-sans);background:var(--bg);color:var(--text);font-si
     </div>
   </div>
 
-  <div id="modeNote" style="display:none;font-size:11px;color:var(--text2);background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:8px 12px">🏍 <strong>Moto market:</strong> shares are calculated on the top-25 brands listed each month (other brands are not counted; a brand outside a month's top 25 counts as 0 for that month). Jan–Oct 2026 vs Jan–Oct 2025.</div>
+  <div id="modeNote" style="display:none;font-size:11px;color:var(--text2);background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:8px 12px">🏍 <strong>Moto market:</strong> shares are calculated on the top-25 brands listed each month (other brands are not counted; a brand outside a month's top 25 counts as 0 for that month). November is the exception: all 81 listed brands are included, so brands that appear only in November show November units only. Jan–Nov 2026 vs Jan–Nov 2025.</div>
   <div class="krow" id="kpiRow"></div>
 
   <!-- MOTO brand detail panel -->
@@ -507,7 +507,7 @@ body{font-family:var(--font-sans);background:var(--bg);color:var(--text);font-si
     <div class="dp-krow" id="mpKrow"></div>
     <div class="tabs">
       <button class="mtab active" data-mtab="month">Monthly 2026 vs 2025</button>
-      <button class="mtab" data-mtab="trend">20-month trend</button>
+      <button class="mtab" data-mtab="trend">22-month trend</button>
       <button class="mtab" data-mtab="comp">Direct competitors</button>
     </div>
     <div class="mtabpanel active" id="mtab-month">
@@ -527,7 +527,7 @@ body{font-family:var(--font-sans);background:var(--bg);color:var(--text);font-si
         <div id="mtChips" style="display:flex;flex-wrap:wrap;gap:5px;max-height:120px;overflow-y:auto;padding:4px 0"></div>
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
-        <div><div class="ctitle">Monthly units — Jan 2025 → Oct 2026</div><div style="position:relative;height:280px"><canvas id="mtVolChart" role="img" aria-label="Monthly units trend"></canvas></div></div>
+        <div><div class="ctitle">Monthly units — Jan 2025 → Nov 2026</div><div style="position:relative;height:280px"><canvas id="mtVolChart" role="img" aria-label="Monthly units trend"></canvas></div></div>
         <div><div class="ctitle">Monthly share of top-25 total (%)</div><div style="position:relative;height:280px"><canvas id="mtShareChart" role="img" aria-label="Monthly share trend"></canvas></div></div>
       </div>
       <div style="margin-top:8px;font-size:10px;color:var(--text3)">2025 months come from the prior-year column of each 2026 report (brands listed in that month's current top 25 only) · share = brand ÷ that month's top-25 total</div>
@@ -549,7 +549,7 @@ body{font-family:var(--font-sans);background:var(--bg);color:var(--text);font-si
     <div class="dp-krow" id="dpKrow"></div>
     <div class="tabs">
       <button class="tab active" data-tab="evo">Year-by-year evolution</button>
-      <button class="tab" data-tab="comp">Jan–Oct 2026 vs 2025</button>
+      <button class="tab" data-tab="comp">Jan–Nov 2026 vs 2025</button>
       <button class="tab" data-tab="rivals">Direct competitors</button>
       <button class="tab" data-tab="trend24">24-Month Trend</button>
     </div>
@@ -565,9 +565,9 @@ body{font-family:var(--font-sans);background:var(--bg);color:var(--text);font-si
     </div>
     <div class="tabpanel" id="tab-comp">
       <div class="dp-g2">
-        <div><div class="ctitle">Jan–Oct 2025 vs Jan–Oct 2026</div>
+        <div><div class="ctitle">Jan–Nov 2025 vs Jan–Nov 2026</div>
           <div style="position:relative;height:220px"><canvas id="dpCompChart" role="img" aria-label="Comparison bar chart"></canvas></div></div>
-        <div><div class="ctitle">Monthly breakdown Jan–Oct 2026</div>
+        <div><div class="ctitle">Monthly breakdown Jan–Nov 2026</div>
           <div style="position:relative;height:220px"><canvas id="dpMoChart" role="img" aria-label="Monthly breakdown"></canvas></div></div>
       </div>
       <div class="ctitle" style="margin-top:4px">Comparison table</div>
@@ -589,16 +589,16 @@ body{font-family:var(--font-sans);background:var(--bg);color:var(--text);font-si
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
         <div>
-          <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.4px;color:var(--text2);margin-bottom:8px">Monthly units — Sep 2024 → Oct 2026</div>
+          <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.4px;color:var(--text2);margin-bottom:8px">Monthly units — Sep 2024 → Nov 2026</div>
           <div style="position:relative;height:280px"><canvas id="t24VolChart" role="img" aria-label="24 month volume trend"></canvas></div>
         </div>
         <div>
-          <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.4px;color:var(--text2);margin-bottom:8px">Monthly market share % — Sep 2024 → Oct 2026</div>
+          <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.4px;color:var(--text2);margin-bottom:8px">Monthly market share % — Sep 2024 → Nov 2026</div>
           <div style="position:relative;height:280px"><canvas id="t24ShareChart" role="img" aria-label="24 month market share trend"></canvas></div>
         </div>
       </div>
       <div style="margin-top:8px;font-size:10px;color:var(--text3)">
-        Sep 2024 → Oct 2026 · Monthly data · Market share = brand units ÷ total market that month
+        Sep 2024 → Nov 2026 · Monthly data · Market share = brand units ÷ total market that month
       </div>
     </div>
   </div>
@@ -704,73 +704,77 @@ let RAW = {
     {b:'LAMBORGHINI',u:55,cat:'Ultra-Luxury'},{b:'FERRARI',u:31,cat:'Ultra-Luxury'},{b:'ROLLS-ROYCE',u:33,cat:'Ultra-Luxury'},
     {b:'LYNK&CO',u:103,cat:'Premium'},{b:'ASTON MARTIN',u:21,cat:'Ultra-Luxury'},
   ]},
-  2026:{total:108174,brands:[
-    {b:'DACIA',u:22633,cat:'Mainstream'},
-    {b:'TOYOTA',u:11370,cat:'Mainstream'},
-    {b:'SKODA',u:8726,cat:'Mainstream'},
-    {b:'VOLKSWAGEN',u:7545,cat:'Mainstream'},
-    {b:'RENAULT',u:5092,cat:'Mainstream'},
-    {b:'BYD',u:4969,cat:'Mainstream'},
-    {b:'HYUNDAI',u:4192,cat:'Mainstream'},
-    {b:'MERCEDES-BENZ',u:4081,cat:'Luxury'},
-    {b:'FORD',u:3978,cat:'Mainstream'},
-    {b:'BMW',u:3838,cat:'Luxury'},
-    {b:'MG',u:3314,cat:'Mainstream'},
-    {b:'CHERY',u:3044,cat:'Mainstream'},
-    {b:'SUZUKI',u:2810,cat:'Mainstream'},
-    {b:'AUDI',u:2579,cat:'Premium'},
-    {b:'MAZDA',u:2236,cat:'Premium'},
-    {b:'KIA',u:2154,cat:'Mainstream'},
-    {b:'TESLA',u:1972,cat:'Premium'},
-    {b:'PEUGEOT',u:1440,cat:'Mainstream'},
-    {b:'GEELY',u:1275,cat:'Mainstream'},
-    {b:'NISSAN',u:1164,cat:'Mainstream'},
-    {b:'VOLVO',u:1154,cat:'Premium'},
-    {b:'KGM',u:1062,cat:'Mainstream'},
-    {b:'CUPRA',u:987,cat:'Premium'},
-    {b:'CITROEN',u:915,cat:'Mainstream'},
-    {b:'OMODA',u:757,cat:'Mainstream'},
-    {b:'HONDA',u:703,cat:'Mainstream'},
-    {b:'OPEL',u:501,cat:'Mainstream'},
-    {b:'JAECOO',u:439,cat:'Mainstream'},
-    {b:'LAND ROVER',u:416,cat:'Luxury'},
-    {b:'PORSCHE',u:387,cat:'Luxury'},
-    {b:'SEAT',u:348,cat:'Mainstream'},
-    {b:'LEXUS',u:342,cat:'Luxury'},
-    {b:'MINI',u:236,cat:'Premium'},
-    {b:'MITSUBISHI',u:202,cat:'Mainstream'},
-    {b:'FIAT',u:188,cat:'Mainstream'},
-    {b:'LEAPMOTOR',u:165,cat:'Mainstream'},
-    {b:'JEEP',u:143,cat:'Premium'},
-    {b:'SUBARU',u:125,cat:'Premium'},
-    {b:'ZEEKR',u:103,cat:'Premium'},
-    {b:'LYNK&CO',u:97,cat:'Premium'},
-    {b:'ALFA ROMEO',u:71,cat:'Premium'},
-    {b:'DFSK',u:68,cat:'Mainstream'},
-    {b:'LAMBORGHINI',u:54,cat:'Ultra-Luxury'},
-    {b:'XPENG',u:50,cat:'Premium'},
-    {b:'FERRARI',u:42,cat:'Ultra-Luxury'},
-    {b:'DS',u:36,cat:'Premium'},
-    {b:'ROLLS-ROYCE',u:31,cat:'Ultra-Luxury'},
-    {b:'BENTLEY',u:28,cat:'Ultra-Luxury'},
-    {b:'BAIC',u:25,cat:'Mainstream'},
+  2026:{total:123299,brands:[
+    {b:'DACIA',u:26471,cat:'Mainstream'},
+    {b:'TOYOTA',u:12845,cat:'Mainstream'},
+    {b:'SKODA',u:9544,cat:'Mainstream'},
+    {b:'VOLKSWAGEN',u:8176,cat:'Mainstream'},
+    {b:'BYD',u:6348,cat:'Mainstream'},
+    {b:'RENAULT',u:6042,cat:'Mainstream'},
+    {b:'HYUNDAI',u:4597,cat:'Mainstream'},
+    {b:'MERCEDES-BENZ',u:4467,cat:'Luxury'},
+    {b:'FORD',u:4435,cat:'Mainstream'},
+    {b:'BMW',u:4241,cat:'Luxury'},
+    {b:'MG',u:4006,cat:'Mainstream'},
+    {b:'SUZUKI',u:3365,cat:'Mainstream'},
+    {b:'CHERY',u:3331,cat:'Mainstream'},
+    {b:'AUDI',u:2843,cat:'Premium'},
+    {b:'TESLA',u:2606,cat:'Premium'},
+    {b:'MAZDA',u:2527,cat:'Premium'},
+    {b:'KIA',u:2328,cat:'Mainstream'},
+    {b:'PEUGEOT',u:1644,cat:'Mainstream'},
+    {b:'GEELY',u:1516,cat:'Mainstream'},
+    {b:'VOLVO',u:1321,cat:'Premium'},
+    {b:'NISSAN',u:1167,cat:'Mainstream'},
+    {b:'KGM',u:1089,cat:'Mainstream'},
+    {b:'CUPRA',u:1079,cat:'Premium'},
+    {b:'CITROEN',u:926,cat:'Mainstream'},
+    {b:'OMODA',u:907,cat:'Mainstream'},
+    {b:'HONDA',u:798,cat:'Mainstream'},
+    {b:'JAECOO',u:542,cat:'Mainstream'},
+    {b:'OPEL',u:533,cat:'Mainstream'},
+    {b:'LAND ROVER',u:454,cat:'Luxury'},
+    {b:'PORSCHE',u:428,cat:'Luxury'},
+    {b:'LEXUS',u:381,cat:'Luxury'},
+    {b:'SEAT',u:367,cat:'Mainstream'},
+    {b:'MINI',u:272,cat:'Premium'},
+    {b:'MITSUBISHI',u:223,cat:'Mainstream'},
+    {b:'LEAPMOTOR',u:205,cat:'Mainstream'},
+    {b:'FIAT',u:199,cat:'Mainstream'},
+    {b:'JEEP',u:151,cat:'Premium'},
+    {b:'SUBARU',u:129,cat:'Premium'},
+    {b:'ZEEKR',u:118,cat:'Premium'},
+    {b:'LYNK&CO',u:105,cat:'Premium'},
+    {b:'DFSK',u:76,cat:'Mainstream'},
+    {b:'ALFA ROMEO',u:73,cat:'Premium'},
+    {b:'XPENG',u:66,cat:'Premium'},
+    {b:'LAMBORGHINI',u:61,cat:'Ultra-Luxury'},
+    {b:'FERRARI',u:45,cat:'Ultra-Luxury'},
+    {b:'DS',u:39,cat:'Premium'},
+    {b:'ROLLS-ROYCE',u:32,cat:'Ultra-Luxury'},
+    {b:'BENTLEY',u:31,cat:'Ultra-Luxury'},
+    {b:'BAIC',u:28,cat:'Mainstream'},
+    {b:'LEPAS',u:23,cat:'Mainstream'},
     {b:'ASTON MARTIN',u:14,cat:'Ultra-Luxury'},
-    {b:'LEPAS',u:13,cat:'Mainstream'},
+    {b:'GAC',u:13,cat:'Mainstream'},
+    {b:'SERES',u:12,cat:'Mainstream'},
     {b:'MASERATI',u:11,cat:'Luxury'},
-    {b:'SWM',u:10,cat:'Mainstream'},
-    {b:'SERES',u:9,cat:'Mainstream'},
-    {b:'FORTHING',u:7,cat:'Mainstream'},
-    {b:'JETOUR',u:5,cat:'Mainstream'},
+    {b:'SWM',u:11,cat:'Mainstream'},
+    {b:'FORTHING',u:8,cat:'Mainstream'},
+    {b:'JETOUR',u:7,cat:'Mainstream'},
     {b:'CADILLAC',u:4,cat:'Luxury'},
+    {b:'CHEVROLET',u:4,cat:'Mainstream'},
     {b:'JAC',u:3,cat:'Mainstream'},
     {b:'INEOS',u:2,cat:'Luxury'},
     {b:'MCLAREN',u:2,cat:'Ultra-Luxury'},
     {b:'LOTUS',u:2,cat:'Luxury'},
-    {b:'CHEVROLET',u:2,cat:'Mainstream'},
     {b:'MORGAN',u:1,cat:'Luxury'},
     {b:'LUCID MOTORS',u:1,cat:'Premium'},
-    {b:'AVANTIER',u:1,cat:'Premium'}
-  ]}
+    {b:'AVANTIER',u:1,cat:'Premium'},
+    {b:'DENZA',u:1,cat:'Mainstream'},
+    {b:'DEEPAL',u:1,cat:'Mainstream'},
+    {b:'EXEED',u:1,cat:'Mainstream'},
+]}
 };
 
 const JM25={total:53515,brands:[
@@ -787,63 +791,67 @@ const JM25={total:53515,brands:[
   {b:'ASTON MARTIN',u:10},{b:'LYNK&CO',u:21},{b:'BYD',u:4},{b:'CHERY',u:0},
 ]};;
 
-let JUL25_YTD={total:120244,brands:[
-  {b:'DACIA',u:34441},
-  {b:'TOYOTA',u:11577},
-  {b:'SKODA',u:9154},
-  {b:'VOLKSWAGEN',u:7807},
-  {b:'RENAULT',u:7781},
-  {b:'HYUNDAI',u:7478},
-  {b:'FORD',u:5331},
-  {b:'BMW',u:4347},
-  {b:'MERCEDES-BENZ',u:4291},
-  {b:'SUZUKI',u:3398},
-  {b:'KIA',u:2770},
-  {b:'MG',u:2567},
-  {b:'AUDI',u:2476},
-  {b:'KGM',u:2077},
-  {b:'PEUGEOT',u:2041},
-  {b:'MAZDA',u:1799},
-  {b:'VOLVO',u:1208},
-  {b:'CUPRA',u:936},
-  {b:'CITROEN',u:924},
-  {b:'TESLA',u:905},
-  {b:'OPEL',u:649},
-  {b:'JEEP',u:627},
-  {b:'HONDA',u:608},
-  {b:'NISSAN',u:603},
-  {b:'GEELY',u:496},
-  {b:'LAND ROVER',u:477},
-  {b:'PORSCHE',u:434},
-  {b:'LEXUS',u:364},
-  {b:'MITSUBISHI',u:360},
-  {b:'FIAT',u:327},
-  {b:'BYD',u:297},
-  {b:'SEAT',u:296},
-  {b:'MINI',u:295},
-  {b:'LEAPMOTOR',u:183},
-  {b:'ALFA ROMEO',u:169},
-  {b:'SUBARU',u:117},
-  {b:'DS',u:99},
-  {b:'DFSK',u:88},
-  {b:'CHERY',u:76},
-  {b:'LYNK&CO',u:70},
-  {b:'BENTLEY',u:50},
-  {b:'LAMBORGHINI',u:49},
-  {b:'BAIC',u:49},
-  {b:'FERRARI',u:27},
-  {b:'FORTHING',u:25},
-  {b:'INEOS',u:24},
-  {b:'ROLLS-ROYCE',u:24},
+let JUL25_YTD={total:134042,brands:[
+  {b:'DACIA',u:38960},
+  {b:'TOYOTA',u:12714},
+  {b:'SKODA',u:10151},
+  {b:'RENAULT',u:8802},
+  {b:'VOLKSWAGEN',u:8518},
+  {b:'HYUNDAI',u:8230},
+  {b:'FORD',u:5977},
+  {b:'BMW',u:4739},
+  {b:'MERCEDES-BENZ',u:4702},
+  {b:'SUZUKI',u:3654},
+  {b:'KIA',u:2951},
+  {b:'MG',u:2870},
+  {b:'AUDI',u:2846},
+  {b:'KGM',u:2265},
+  {b:'PEUGEOT',u:2204},
+  {b:'MAZDA',u:1989},
+  {b:'VOLVO',u:1320},
+  {b:'CUPRA',u:1069},
+  {b:'TESLA',u:1026},
+  {b:'CITROEN',u:1009},
+  {b:'OPEL',u:779},
+  {b:'NISSAN',u:757},
+  {b:'JEEP',u:674},
+  {b:'HONDA',u:664},
+  {b:'GEELY',u:574},
+  {b:'LAND ROVER',u:515},
+  {b:'BYD',u:495},
+  {b:'PORSCHE',u:481},
+  {b:'LEXUS',u:407},
+  {b:'MITSUBISHI',u:396},
+  {b:'FIAT',u:335},
+  {b:'SEAT',u:331},
+  {b:'MINI',u:310},
+  {b:'LEAPMOTOR',u:209},
+  {b:'CHERY',u:183},
+  {b:'ALFA ROMEO',u:182},
+  {b:'SUBARU',u:128},
+  {b:'DS',u:114},
+  {b:'DFSK',u:101},
+  {b:'LYNK&CO',u:82},
+  {b:'BENTLEY',u:57},
+  {b:'BAIC',u:53},
+  {b:'LAMBORGHINI',u:50},
+  {b:'FERRARI',u:30},
+  {b:'FORTHING',u:27},
+  {b:'INEOS',u:25},
+  {b:'ROLLS-ROYCE',u:25},
   {b:'MASERATI',u:17},
-  {b:'ASTON MARTIN',u:15},
+  {b:'ASTON MARTIN',u:16},
+  {b:'SWM',u:7},
   {b:'CADILLAC',u:6},
-  {b:'SWM',u:5},
   {b:'MCLAREN',u:3},
   {b:'LOTUS',u:2},
-  {b:'CHEVROLET',u:1},
+  {b:'CHEVROLET',u:2},
+  {b:'OMODA',u:2},
   {b:'XPENG',u:1},
-  {b:'OMODA',u:1}
+  {b:'JAECOO',u:1},
+  {b:'JETOUR',u:1},
+  {b:'SMART',u:1},
+  {b:'ARO',u:1},
 ]};
 
 const MONTHLY26={
@@ -917,10 +925,11 @@ const MONTHLY26_JUL={total:11633,brands:[
 const MONTHLY26_AUG={total:9470,brands:[{b:'DACIA',u:2142},{b:'TOYOTA',u:1229},{b:'SKODA',u:845},{b:'VOLKSWAGEN',u:700},{b:'BYD',u:653},{b:'BMW',u:428},{b:'MERCEDES-BENZ',u:394},{b:'RENAULT',u:373},{b:'MG',u:345},{b:'FORD',u:321},{b:'HYUNDAI',u:287},{b:'CHERY',u:225},{b:'SUZUKI',u:225},{b:'AUDI',u:170},{b:'GEELY',u:117},{b:'CUPRA',u:103},{b:'KIA',u:88},{b:'MAZDA',u:86},{b:'VOLVO',u:86},{b:'OMODA',u:74},{b:'JAECOO',u:47},{b:'HONDA',u:47},{b:'CITROEN',u:46},{b:'PORSCHE',u:41},{b:'SEAT',u:36},{b:'KGM',u:34},{b:'FIAT',u:32},{b:'JEEP',u:32},{b:'LEXUS',u:30},{b:'PEUGEOT',u:30},{b:'MITSUBISHI',u:27},{b:'MINI',u:26},{b:'LAND ROVER',u:22},{b:'ALFA ROMEO',u:16},{b:'LEAPMOTOR',u:14},{b:'DFSK',u:13},{b:'LYNK&CO',u:12},{b:'XPENG',u:12},{b:'ZEEKR',u:11},{b:'OPEL',u:10},{b:'SUBARU',u:10},{b:'LAMBORGHINI',u:6},{b:'BENTLEY',u:5},{b:'TESLA',u:5},{b:'FERRARI',u:5},{b:'BAIC',u:3},{b:'NISSAN',u:3},{b:'SWM',u:2},{b:'LEPAS',u:1},{b:'MASERATI',u:1}]};
 const MONTHLY26_SEP={total:10947,brands:[{b:'DACIA',u:2705},{b:'TOYOTA',u:1435},{b:'SKODA',u:795},{b:'BYD',u:708},{b:'VOLKSWAGEN',u:640},{b:'RENAULT',u:639},{b:'MG',u:464},{b:'MERCEDES-BENZ',u:426},{b:'BMW',u:390},{b:'HYUNDAI',u:345},{b:'FORD',u:323},{b:'SUZUKI',u:298},{b:'CHERY',u:217},{b:'AUDI',u:203},{b:'OMODA',u:203},{b:'GEELY',u:185},{b:'MAZDA',u:164},{b:'KIA',u:126},{b:'VOLVO',u:104},{b:'PEUGEOT',u:67},{b:'CUPRA',u:61},{b:'HONDA',u:56},{b:'LEXUS',u:43},{b:'JAECOO',u:39},{b:'PORSCHE',u:31},{b:'KGM',u:30},{b:'LAND ROVER',u:27},{b:'SEAT',u:24},{b:'MITSUBISHI',u:20},{b:'MINI',u:19},{b:'TESLA',u:19},{b:'CITROEN',u:18},{b:'FIAT',u:15},{b:'ZEEKR',u:15},{b:'LEAPMOTOR',u:14},{b:'XPENG',u:12},{b:'DFSK',u:12},{b:'SUBARU',u:11},{b:'JEEP',u:7},{b:'OPEL',u:5},{b:'LYNK&CO',u:5},{b:'LAMBORGHINI',u:4},{b:'FERRARI',u:4},{b:'BAIC',u:3},{b:'SERES',u:3},{b:'ROLLS-ROYCE',u:3},{b:'BENTLEY',u:3},{b:'SWM',u:3},{b:'ALFA ROMEO',u:2},{b:'NISSAN',u:2}]};
 const MONTHLY26_OCT={total:11921,brands:[{b:'DACIA',u:2814},{b:'TOYOTA',u:1447},{b:'SKODA',u:810},{b:'BYD',u:796},{b:'RENAULT',u:534},{b:'FORD',u:530},{b:'MG',u:482},{b:'VOLKSWAGEN',u:474},{b:'HYUNDAI',u:451},{b:'MERCEDES-BENZ',u:417},{b:'SUZUKI',u:411},{b:'TESLA',u:389},{b:'BMW',u:342},{b:'CHERY',u:250},{b:'MAZDA',u:236},{b:'GEELY',u:227},{b:'AUDI',u:211},{b:'KIA',u:168},{b:'OMODA',u:128},{b:'VOLVO',u:117},{b:'JAECOO',u:90},{b:'HONDA',u:61},{b:'CITROEN',u:59},{b:'CUPRA',u:56},{b:'PEUGEOT',u:53},{b:'LEXUS',u:41},{b:'LAND ROVER',u:38},{b:'PORSCHE',u:38},{b:'MINI',u:29},{b:'SEAT',u:25},{b:'LEAPMOTOR',u:22},{b:'KGM',u:22},{b:'MITSUBISHI',u:20},{b:'XPENG',u:19},{b:'ZEEKR',u:18},{b:'LYNK&CO',u:15},{b:'FIAT',u:13},{b:'LEPAS',u:12},{b:'OPEL',u:7},{b:'FERRARI',u:7},{b:'JEEP',u:7},{b:'SUBARU',u:7},{b:'SERES',u:6},{b:'DFSK',u:6},{b:'JETOUR',u:4},{b:'BAIC',u:4},{b:'LAMBORGHINI',u:3},{b:'ALFA ROMEO',u:2},{b:'NISSAN',u:2},{b:'ASTON MARTIN',u:1}]};
+const MONTHLY26_NOV={total:15125,brands:[{b:'DACIA',u:3838},{b:'TOYOTA',u:1475},{b:'BYD',u:1379},{b:'RENAULT',u:950},{b:'SKODA',u:818},{b:'MG',u:692},{b:'TESLA',u:634},{b:'VOLKSWAGEN',u:631},{b:'SUZUKI',u:555},{b:'FORD',u:457},{b:'HYUNDAI',u:405},{b:'BMW',u:403},{b:'MERCEDES-BENZ',u:386},{b:'MAZDA',u:291},{b:'CHERY',u:287},{b:'AUDI',u:264},{b:'GEELY',u:241},{b:'PEUGEOT',u:204},{b:'KIA',u:174},{b:'VOLVO',u:167},{b:'OMODA',u:150},{b:'JAECOO',u:103},{b:'HONDA',u:95},{b:'CUPRA',u:92},{b:'PORSCHE',u:41},{b:'LEAPMOTOR',u:40},{b:'LEXUS',u:39},{b:'LAND ROVER',u:38},{b:'MINI',u:36},{b:'OPEL',u:32},{b:'KGM',u:27},{b:'MITSUBISHI',u:21},{b:'SEAT',u:19},{b:'XPENG',u:16},{b:'ZEEKR',u:15},{b:'GAC',u:13},{b:'CITROEN',u:11},{b:'FIAT',u:11},{b:'LEPAS',u:10},{b:'JEEP',u:8},{b:'DFSK',u:8},{b:'LYNK&CO',u:8},{b:'LAMBORGHINI',u:7},{b:'SUBARU',u:4},{b:'SERES',u:3},{b:'BENTLEY',u:3},{b:'FERRARI',u:3},{b:'NISSAN',u:3},{b:'DS',u:3},{b:'BAIC',u:3},{b:'ALFA ROMEO',u:2},{b:'JETOUR',u:2},{b:'CHEVROLET',u:2},{b:'FORTHING',u:1},{b:'DENZA',u:1},{b:'DEEPAL',u:1},{b:'SWM',u:1},{b:'ROLLS-ROYCE',u:1},{b:'EXEED',u:1}]};
 const MONTHS26=[
   {mo:'Jan',data:MONTHLY26.Jan},{mo:'Feb',data:MONTHLY26.Feb},
   {mo:'Mar',data:MONTHLY26.Mar},{mo:'Apr',data:MONTHLY26.Apr},{mo:'May',data:MONTHLY26.May},
-  {mo:'Jun',data:MONTHLY26_JUN},{mo:'Jul',data:MONTHLY26_JUL},{mo:'Aug',data:MONTHLY26_AUG},{mo:'Sep',data:MONTHLY26_SEP},{mo:'Oct',data:MONTHLY26_OCT}
+  {mo:'Jun',data:MONTHLY26_JUN},{mo:'Jul',data:MONTHLY26_JUL},{mo:'Aug',data:MONTHLY26_AUG},{mo:'Sep',data:MONTHLY26_SEP},{mo:'Oct',data:MONTHLY26_OCT},{mo:'Nov',data:MONTHLY26_NOV}
 ];
 
 const CAT={
@@ -935,7 +944,7 @@ let PERIOD_META={
   2023:{total:142783,label:'2023',hasPrev:false,prevLabel:null},
   2024:{total:148596,label:'2024',hasPrev:true, prevLabel:'2023',prevTotal:142783,prevSrc:2023},
   2025:{total:155251,label:'2025',hasPrev:true, prevLabel:'2024',prevTotal:148596,prevSrc:2024},
-  2026:{total:108174, label:'Jan–Oct 2026',hasPrev:true,prevLabel:'Jan–Oct 2025',prevTotal:120244,prevSrc:'jul25'},
+  2026:{total:123299, label:'Jan–Nov 2026',hasPrev:true,prevLabel:'Jan–Nov 2025',prevTotal:134042,prevSrc:'jul25'},
 };
 
 function getU(year,brand){
@@ -1209,7 +1218,7 @@ function openBrandCar(brand){
 
   document.getElementById('dpKrow').innerHTML=`
     <div class="kpi"><div class="kpi-lbl">2025 full year</div><div class="kpi-val">${u25.toLocaleString()}</div><div class="kpi-sub">${s25}% market share</div></div>
-    <div class="kpi"><div class="kpi-lbl">Jan–Oct 2026</div><div class="kpi-val">${u26.toLocaleString()}</div><div class="kpi-sub">${s26}% share${gYTD!==null?`<br><span class="delta ${gYTD>=0?'up':'down'}">${gYTD>=0?'+':''}${gYTD}% vs Jan–Oct 2025</span>`:''}</div></div>
+    <div class="kpi"><div class="kpi-lbl">Jan–Nov 2026</div><div class="kpi-val">${u26.toLocaleString()}</div><div class="kpi-sub">${s26}% share${gYTD!==null?`<br><span class="delta ${gYTD>=0?'up':'down'}">${gYTD>=0?'+':''}${gYTD}% vs Jan–Nov 2025</span>`:''}</div></div>
     <div class="kpi"><div class="kpi-lbl">2024→2025</div><div class="kpi-val" style="font-size:16px">${g2425!==null?(g2425>=0?'+':'')+g2425+'%':'n/a'}</div></div>
     <div class="kpi"><div class="kpi-lbl">2023→2024</div><div class="kpi-val" style="font-size:16px">${g2324!==null?(g2324>=0?'+':'')+g2324+'%':'n/a'}</div></div>`;
 
@@ -1241,8 +1250,8 @@ function openBrandCar(brand){
     ['2023',u23,RAW[2023].total,null],
     ['2024',u24,RAW[2024].total,u23>0?((u24-u23)/u23*100).toFixed(1):null],
     ['2025 (full year)',u25,RAW[2025].total,u24>0?((u25-u24)/u24*100).toFixed(1):null],
-    ['Jan–Oct 2025',u25ytd,JUL25_YTD.total,null],
-    ['Jan–Oct 2026',u26,RAW[2026].total,u25ytd>0?((u26-u25ytd)/u25ytd*100).toFixed(1):null],
+    ['Jan–Nov 2025',u25ytd,JUL25_YTD.total,null],
+    ['Jan–Nov 2026',u26,RAW[2026].total,u25ytd>0?((u26-u25ytd)/u25ytd*100).toFixed(1):null],
   ];
   document.getElementById('dpTable').innerHTML=`
     <thead><tr><th>Period</th><th>Units</th><th>Market share</th><th>YoY change</th></tr></thead>
@@ -1257,7 +1266,7 @@ function openBrandCar(brand){
   if(dpComp)dpComp.destroy();
   dpComp=new Chart(document.getElementById('dpCompChart'),{
     type:'bar',
-    data:{labels:['Jan–Oct 2025','Jan–Oct 2026'],datasets:[{
+    data:{labels:['Jan–Nov 2025','Jan–Nov 2026'],datasets:[{
       data:[u25ytd,u26],backgroundColor:[c.fill+'55',c.fill],borderWidth:0,borderRadius:4
     }]},
     options:{responsive:true,maintainAspectRatio:false,
@@ -1277,7 +1286,7 @@ function openBrandCar(brand){
   });
 
   document.getElementById('dpCompTable').innerHTML=`
-    <thead><tr><th>Metric</th><th>Jan–Oct 2025</th><th>Jan–Oct 2026</th><th>Change</th></tr></thead>
+    <thead><tr><th>Metric</th><th>Jan–Nov 2025</th><th>Jan–Nov 2026</th><th>Change</th></tr></thead>
     <tbody>
       <tr class="hl"><td>Units</td><td>${u25ytd.toLocaleString()}</td><td>${u26.toLocaleString()}</td><td>${u25ytd>0?`<span class="delta ${((u26-u25ytd)/u25ytd*100)>=0?'up':'down'}">${((u26-u25ytd)/u25ytd*100).toFixed(1)}%</span>`:'—'}</td></tr>
       <tr><td>Market share</td><td>${(JUL25_YTD.total>0?(u25ytd/JUL25_YTD.total*100):0).toFixed(2)}%</td><td>${(RAW[2026].total>0?(u26/RAW[2026].total*100):0).toFixed(2)}%</td><td><span class="delta ${(u26/RAW[2026].total-u25ytd/JUL25_YTD.total)>=0?'up':'down'}">${((u26/RAW[2026].total-u25ytd/JUL25_YTD.total)*100).toFixed(2)} pp</span></td></tr>
@@ -1363,7 +1372,7 @@ let CUST_PERIODS = [
   {key:'2023', label:'2023',    mktTotal:142783, src:2023},
   {key:'2024', label:'2024',    mktTotal:148596, src:2024},
   {key:'2025', label:'2025',    mktTotal:155251, src:2025},
-  {key:'ytd', label:'YTD 2026 (Jan–Oct)',mktTotal:108174, src:2026},
+  {key:'ytd', label:'YTD 2026 (Jan–Nov)',mktTotal:123299, src:2026},
 ];
 
 let custState = {
@@ -2587,60 +2596,60 @@ document.querySelectorAll('.eu-tab').forEach(t=>{
 
 // ── 24-MONTH TREND DATA ────────────────────────────────────────────────────────
 const MONTHLY_24 = {
-  labels: ["Sep 24", "Oct 24", "Nov 24", "Dec 24", "Jan 25", "Feb 25", "Mar 25", "Apr 25", "May 25", "Jun 25", "Jul 25", "Aug 25", "Sep 25", "Oct 25", "Nov 25", "Dec 25", "Jan 26", "Feb 26", "Mar 26", "Apr 26", "May 26", "Jun 26", "Jul 26", "Aug 26", "Sep 26", "Oct 26"],
-  keys: ["2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10"],
-  totals: [8870, 11428, 10071, 13316, 11782, 11697, 9792, 9847, 10406, 10469, 16210, 15016, 12359, 12701, 13793, 21182, 7581, 8546, 9850, 9588, 11219, 16008, 11633, 9470, 10947, 11921],
+  labels: ["Sep 24", "Oct 24", "Nov 24", "Dec 24", "Jan 25", "Feb 25", "Mar 25", "Apr 25", "May 25", "Jun 25", "Jul 25", "Aug 25", "Sep 25", "Oct 25", "Nov 25", "Dec 25", "Jan 26", "Feb 26", "Mar 26", "Apr 26", "May 26", "Jun 26", "Jul 26", "Aug 26", "Sep 26", "Oct 26", "Nov 26"],
+  keys: ["2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"],
+  totals: [8870, 11428, 10071, 13316, 11782, 11697, 9792, 9847, 10406, 10469, 16210, 15016, 12359, 12701, 13798, 21182, 7581, 8546, 9850, 9588, 11219, 16008, 11633, 9470, 10947, 11921, 15125],
   brands: {
-    'DACIA': [2129, 2974, 2825, 4493, 4010, 3532, 2359, 2325, 2649, 2744, 5106, 4153, 4124, 3439, 4519, 6796, 1442, 1685, 1856, 1711, 2132, 2860, 3286, 2142, 2705, 2814],
-    'TOYOTA': [818, 1040, 888, 833, 944, 1005, 925, 997, 967, 969, 1757, 1634, 1047, 1332, 1137, 1704, 756, 894, 922, 1062, 1139, 1248, 1238, 1229, 1435, 1447],
-    'SKODA': [626, 1114, 778, 1156, 892, 878, 869, 842, 909, 938, 1259, 798, 896, 873, 997, 1148, 690, 865, 990, 775, 910, 1244, 802, 845, 795, 810],
-    'VOLKSWAGEN': [595, 769, 812, 882, 831, 842, 849, 642, 801, 721, 961, 740, 660, 760, 711, 1043, 646, 610, 922, 913, 811, 1037, 792, 700, 640, 474],
-    'RENAULT': [473, 639, 565, 1236, 704, 738, 525, 565, 631, 580, 976, 1018, 1139, 905, 1021, 2638, 254, 583, 454, 366, 389, 964, 536, 373, 639, 534],
-    'HYUNDAI': [846, 961, 801, 699, 677, 563, 557, 499, 576, 544, 1130, 1578, 690, 664, 752, 1122, 390, 386, 461, 396, 435, 745, 296, 287, 345, 451],
-    'FORD': [374, 507, 471, 448, 419, 535, 450, 423, 473, 421, 660, 735, 551, 664, 646, 812, 333, 359, 358, 353, 427, 588, 386, 321, 323, 530],
-    'MERCEDES-BENZ': [367, 444, 332, 461, 437, 404, 368, 468, 431, 467, 517, 411, 358, 430, 411, 361, 397, 358, 291, 445, 407, 386, 560, 394, 426, 417],
-    'BMW': [350, 449, 270, 406, 447, 438, 364, 488, 483, 368, 401, 565, 373, 420, 392, 491, 385, 381, 375, 394, 338, 454, 351, 428, 390, 342],
-    'SUZUKI': [222, 297, 288, 327, 354, 388, 358, 322, 318, 299, 560, 423, 143, 233, 256, 300, 250, 285, 243, 232, 262, 297, 307, 225, 298, 411],
-    'MG': [50, 203, 233, 250, 232, 212, 196, 208, 253, 226, 307, 313, 280, 340, 303, 526, 92, 149, 258, 322, 477, 459, 266, 345, 464, 482],
-    'KIA': [191, 387, 321, 445, 212, 196, 334, 318, 210, 194, 379, 416, 271, 240, 181, 243, 143, 130, 259, 201, 344, 581, 114, 88, 126, 168],
-    'AUDI': [241, 270, 221, 205, 220, 249, 176, 242, 187, 271, 290, 238, 248, 355, 370, 324, 232, 226, 246, 348, 371, 318, 254, 170, 203, 211],
-    'KGM': [144, 225, 181, 161, 221, 216, 211, 180, 233, 209, 242, 227, 180, 158, 188, 630, 59, 74, 67, 0, 93, 442, 160, 34, 30, 22],
-    'MAZDA': [54, 92, 150, 150, 151, 160, 193, 205, 182, 148, 216, 288, 119, 137, 190, 218, 121, 145, 202, 260, 310, 576, 136, 86, 164, 236],
-    'PEUGEOT': [333, 140, 164, 178, 75, 306, 214, 197, 97, 309, 266, 229, 158, 190, 163, 107, 215, 250, 112, 196, 250, 212, 55, 30, 67, 53],
-    'BYD': [1, 0, 0, 1, 1, 0, 2, 0, 1, 1, 0, 28, 112, 152, 198, 405, 312, 252, 279, 344, 459, 494, 672, 653, 708, 796],
-    'TESLA': [186, 164, 86, 201, 125, 56, 39, 70, 47, 25, 61, 121, 102, 259, 121, 89, 232, 192, 121, 107, 149, 658, 100, 5, 19, 389],
-    'CHERY': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 9, 25, 41, 107, 281, 212, 318, 340, 356, 381, 404, 341, 225, 217, 250],
-    'VOLVO': [65, 101, 91, 134, 105, 112, 93, 88, 114, 165, 114, 119, 146, 152, 112, 157, 143, 126, 118, 98, 116, 110, 136, 86, 104, 117],
-    'CUPRA': [75, 85, 85, 74, 75, 73, 77, 99, 102, 90, 110, 107, 81, 122, 133, 102, 79, 69, 110, 108, 93, 251, 57, 103, 61, 56],
-    'NISSAN': [19, 48, 39, 37, 79, 57, 32, 41, 35, 35, 62, 15, 37, 210, 154, 273, 67, 67, 570, 101, 0, 320, 1, 3, 2, 2],
-    'CITROEN': [89, 24, 19, 103, 44, 160, 82, 66, 139, 107, 106, 116, 52, 52, 85, 156, 0, 38, 0, 122, 121, 403, 63, 46, 18, 59],
-    'OPEL': [205, 26, 70, 23, 16, 30, 50, 38, 106, 108, 42, 106, 78, 75, 130, 165, 0, 0, 113, 185, 83, 38, 19, 10, 5, 7],
-    'HONDA': [53, 70, 57, 45, 43, 50, 34, 41, 45, 58, 102, 127, 57, 51, 56, 115, 0, 0, 86, 86, 80, 194, 36, 47, 56, 61],
-    'GEELY': [5, 5, 10, 6, 31, 31, 44, 43, 38, 54, 55, 67, 66, 67, 78, 53, 57, 68, 97, 107, 142, 131, 144, 117, 185, 227],
-    'LAND ROVER': [47, 52, 31, 30, 47, 56, 48, 54, 31, 32, 50, 71, 41, 47, 38, 55, 0, 36, 0, 0, 0, 93, 28, 22, 27, 38],
-    'PORSCHE': [37, 47, 35, 26, 34, 53, 40, 42, 53, 47, 51, 52, 30, 32, 47, 43, 35, 0, 0, 0, 0, 56, 40, 41, 31, 38],
-    'SEAT': [18, 29, 22, 27, 20, 18, 29, 70, 32, 29, 29, 27, 15, 27, 35, 81, 0, 0, 0, 0, 0, 62, 65, 36, 24, 25],
-    'LEAPMOTOR': [0, 0, 3, 14, 47, 52, 36, 3, 0, 3, 5, 1, 1, 35, 26, 94, 39, 0, 0, 0, 0, 5, 13, 14, 14, 22],
-    'LEXUS': [35, 33, 24, 39, 36, 21, 25, 22, 41, 53, 56, 32, 37, 41, 43, 55, 0, 0, 0, 0, 0, 52, 41, 30, 43, 41],
-    'MINI': [15, 33, 30, 32, 32, 33, 32, 33, 32, 24, 30, 20, 33, 26, 15, 7, 0, 0, 0, 0, 0, 35, 34, 26, 19, 29],
-    'JEEP': [120, 89, 77, 77, 117, 99, 61, 67, 35, 49, 113, 30, 21, 35, 47, 86, 0, 0, 0, 0, 0, 23, 8, 32, 7, 7],
-    'OMODA': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 54, 131, 74, 203, 128],
-    'JAECOO': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 41, 56, 47, 39, 90],
-    'MITSUBISHI': [10, 17, 10, 21, 16, 12, 13, 21, 26, 49, 45, 60, 68, 50, 36, 69, null, null, null, null, null, 31, 21, 27, 20, 20],
-    'FIAT': [44, 40, 40, 41, 27, 22, 33, 32, 26, 30, 37, 47, 45, 28, 8, 309, null, null, null, null, null, 18, 10, 32, 15, 13],
-    'SUBARU': [1, 5, 4, 3, 4, 5, 4, 15, 13, 12, 17, 22, 10, 15, 11, 8, null, null, null, null, null, 20, 6, 10, 11, 7],
-    'ALFA ROMEO': [6, 13, 13, 13, 18, 27, 5, 18, 19, 9, 16, 22, 22, 13, 13, 47, null, null, null, null, null, 18, 4, 16, 2, 2],
-    'DS': [6, 2, 6, 4, 3, 16, 5, 26, 18, 22, 9, 14, 5, 3, 15, 8, null, null, null, null, null, 3, 1, 0, 0, 0],
-    'LYNK&CO': [0, 5, 0, 4, 2, 3, 6, 4, 6, 7, 17, 4, 10, 11, 12, 21, null, null, null, null, null, 14, 8, 12, 5, 15],
-    'DFSK': [0, 2, 2, 8, 11, 13, 18, 2, 1, 5, 16, 9, 9, 4, 13, 16, null, null, null, null, null, 12, 7, 13, 12, 6],
-    'LAMBORGHINI': [0, 3, 1, 0, 1, 2, 4, 4, 7, 8, 10, 3, 5, 5, 0, 5, null, null, null, null, null, 8, 5, 6, 4, 3],
-    'XPENG': [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, null, null, null, null, null, 0, 7, 12, 12, 19],
-    'FERRARI': [10, 5, 6, 3, 1, 7, 2, 0, 3, 0, 4, 2, 3, 5, 3, 1, null, null, null, null, null, 14, 2, 5, 4, 7],
-    'ROLLS-ROYCE': [0, 2, 2, 2, 3, 3, 2, 4, 4, 5, 0, 2, 3, 6, 1, 0, null, null, null, null, null, 7, 5, 0, 3, 0],
-    'BENTLEY': [0, 2, 0, 5, 7, 9, 7, 6, 5, 6, 4, 3, 3, 4, 7, 5, null, null, null, null, null, 2, 3, 5, 3, 0],
-    'BAIC': [5, 2, 2, 4, 5, 0, 7, 7, 2, 3, 4, 7, 7, 6, 4, 2, null, null, null, null, null, 3, 0, 3, 3, 4],
-    'ASTON MARTIN': [0, 0, 0, 2, 1, 2, 5, 1, 1, 2, 3, 0, 3, 0, 0, 2, null, null, null, null, null, 4, 3, 0, 0, 1],
-    'ZEEKR': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, null, null, null, null, null, 12, 18, 11, 15, 18],
+    'DACIA': [2129, 2974, 2825, 4493, 4010, 3532, 2359, 2325, 2649, 2744, 5106, 4153, 4124, 3439, 4519, 6796, 1442, 1685, 1856, 1711, 2132, 2860, 3286, 2142, 2705, 2814, 3838],
+    'TOYOTA': [818, 1040, 888, 833, 944, 1005, 925, 997, 967, 969, 1757, 1634, 1047, 1332, 1137, 1704, 756, 894, 922, 1062, 1139, 1248, 1238, 1229, 1435, 1447, 1475],
+    'SKODA': [626, 1114, 778, 1156, 892, 878, 869, 842, 909, 938, 1259, 798, 896, 873, 997, 1148, 690, 865, 990, 775, 910, 1244, 802, 845, 795, 810, 818],
+    'VOLKSWAGEN': [595, 769, 812, 882, 831, 842, 849, 642, 801, 721, 961, 740, 660, 760, 711, 1043, 646, 610, 922, 913, 811, 1037, 792, 700, 640, 474, 631],
+    'RENAULT': [473, 639, 565, 1236, 704, 738, 525, 565, 631, 580, 976, 1018, 1139, 905, 1021, 2638, 254, 583, 454, 366, 389, 964, 536, 373, 639, 534, 950],
+    'HYUNDAI': [846, 961, 801, 699, 677, 563, 557, 499, 576, 544, 1130, 1578, 690, 664, 752, 1122, 390, 386, 461, 396, 435, 745, 296, 287, 345, 451, 405],
+    'FORD': [374, 507, 471, 448, 419, 535, 450, 423, 473, 421, 660, 735, 551, 664, 646, 812, 333, 359, 358, 353, 427, 588, 386, 321, 323, 530, 457],
+    'MERCEDES-BENZ': [367, 444, 332, 461, 437, 404, 368, 468, 431, 467, 517, 411, 358, 430, 411, 361, 397, 358, 291, 445, 407, 386, 560, 394, 426, 417, 386],
+    'BMW': [350, 449, 270, 406, 447, 438, 364, 488, 483, 368, 401, 565, 373, 420, 392, 491, 385, 381, 375, 394, 338, 454, 351, 428, 390, 342, 403],
+    'SUZUKI': [222, 297, 288, 327, 354, 388, 358, 322, 318, 299, 560, 423, 143, 233, 256, 300, 250, 285, 243, 232, 262, 297, 307, 225, 298, 411, 555],
+    'MG': [50, 203, 233, 250, 232, 212, 196, 208, 253, 226, 307, 313, 280, 340, 303, 526, 92, 149, 258, 322, 477, 459, 266, 345, 464, 482, 692],
+    'KIA': [191, 387, 321, 445, 212, 196, 334, 318, 210, 194, 379, 416, 271, 240, 181, 243, 143, 130, 259, 201, 344, 581, 114, 88, 126, 168, 174],
+    'AUDI': [241, 270, 221, 205, 220, 249, 176, 242, 187, 271, 290, 238, 248, 355, 370, 324, 232, 226, 246, 348, 371, 318, 254, 170, 203, 211, 264],
+    'KGM': [144, 225, 181, 161, 221, 216, 211, 180, 233, 209, 242, 227, 180, 158, 188, 630, 59, 74, 67, 0, 93, 442, 160, 34, 30, 22, 27],
+    'MAZDA': [54, 92, 150, 150, 151, 160, 193, 205, 182, 148, 216, 288, 119, 137, 190, 218, 121, 145, 202, 260, 310, 576, 136, 86, 164, 236, 291],
+    'PEUGEOT': [333, 140, 164, 178, 75, 306, 214, 197, 97, 309, 266, 229, 158, 190, 163, 107, 215, 250, 112, 196, 250, 212, 55, 30, 67, 53, 204],
+    'BYD': [1, 0, 0, 1, 1, 0, 2, 0, 1, 1, 0, 28, 112, 152, 198, 405, 312, 252, 279, 344, 459, 494, 672, 653, 708, 796, 1379],
+    'TESLA': [186, 164, 86, 201, 125, 56, 39, 70, 47, 25, 61, 121, 102, 259, 121, 89, 232, 192, 121, 107, 149, 658, 100, 5, 19, 389, 634],
+    'CHERY': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 9, 25, 41, 107, 281, 212, 318, 340, 356, 381, 404, 341, 225, 217, 250, 287],
+    'VOLVO': [65, 101, 91, 134, 105, 112, 93, 88, 114, 165, 114, 119, 146, 152, 112, 157, 143, 126, 118, 98, 116, 110, 136, 86, 104, 117, 167],
+    'CUPRA': [75, 85, 85, 74, 75, 73, 77, 99, 102, 90, 110, 107, 81, 122, 133, 102, 79, 69, 110, 108, 93, 251, 57, 103, 61, 56, 92],
+    'NISSAN': [19, 48, 39, 37, 79, 57, 32, 41, 35, 35, 62, 15, 37, 210, 154, 273, 67, 67, 570, 101, 0, 320, 1, 3, 2, 2, 3],
+    'CITROEN': [89, 24, 19, 103, 44, 160, 82, 66, 139, 107, 106, 116, 52, 52, 85, 156, 0, 38, 0, 122, 121, 403, 63, 46, 18, 59, 11],
+    'OPEL': [205, 26, 70, 23, 16, 30, 50, 38, 106, 108, 42, 106, 78, 75, 130, 165, 0, 0, 113, 185, 83, 38, 19, 10, 5, 7, 32],
+    'HONDA': [53, 70, 57, 45, 43, 50, 34, 41, 45, 58, 102, 127, 57, 51, 56, 115, 0, 0, 86, 86, 80, 194, 36, 47, 56, 61, 95],
+    'GEELY': [5, 5, 10, 6, 31, 31, 44, 43, 38, 54, 55, 67, 66, 67, 78, 53, 57, 68, 97, 107, 142, 131, 144, 117, 185, 227, 241],
+    'LAND ROVER': [47, 52, 31, 30, 47, 56, 48, 54, 31, 32, 50, 71, 41, 47, 38, 55, 0, 36, 0, 0, 0, 93, 28, 22, 27, 38, 38],
+    'PORSCHE': [37, 47, 35, 26, 34, 53, 40, 42, 53, 47, 51, 52, 30, 32, 47, 43, 35, 0, 0, 0, 0, 56, 40, 41, 31, 38, 41],
+    'SEAT': [18, 29, 22, 27, 20, 18, 29, 70, 32, 29, 29, 27, 15, 27, 35, 81, 0, 0, 0, 0, 0, 62, 65, 36, 24, 25, 19],
+    'LEAPMOTOR': [0, 0, 3, 14, 47, 52, 36, 3, 0, 3, 5, 1, 1, 35, 26, 94, 39, 0, 0, 0, 0, 5, 13, 14, 14, 22, 40],
+    'LEXUS': [35, 33, 24, 39, 36, 21, 25, 22, 41, 53, 56, 32, 37, 41, 43, 55, 0, 0, 0, 0, 0, 52, 41, 30, 43, 41, 39],
+    'MINI': [15, 33, 30, 32, 32, 33, 32, 33, 32, 24, 30, 20, 33, 26, 15, 7, 0, 0, 0, 0, 0, 35, 34, 26, 19, 29, 36],
+    'JEEP': [120, 89, 77, 77, 117, 99, 61, 67, 35, 49, 113, 30, 21, 35, 47, 86, 0, 0, 0, 0, 0, 23, 8, 32, 7, 7, 8],
+    'OMODA': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 54, 131, 74, 203, 128, 150],
+    'JAECOO': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 41, 56, 47, 39, 90, 103],
+    'MITSUBISHI': [10, 17, 10, 21, 16, 12, 13, 21, 26, 49, 45, 60, 68, 50, 36, 69, null, null, null, null, null, 31, 21, 27, 20, 20, 21],
+    'FIAT': [44, 40, 40, 41, 27, 22, 33, 32, 26, 30, 37, 47, 45, 28, 8, 309, null, null, null, null, null, 18, 10, 32, 15, 13, 11],
+    'SUBARU': [1, 5, 4, 3, 4, 5, 4, 15, 13, 12, 17, 22, 10, 15, 11, 8, null, null, null, null, null, 20, 6, 10, 11, 7, 4],
+    'ALFA ROMEO': [6, 13, 13, 13, 18, 27, 5, 18, 19, 9, 16, 22, 22, 13, 13, 47, null, null, null, null, null, 18, 4, 16, 2, 2, 2],
+    'DS': [6, 2, 6, 4, 3, 16, 5, 26, 18, 22, 9, 14, 5, 3, 15, 8, null, null, null, null, null, 3, 1, 0, 0, 0, 3],
+    'LYNK&CO': [0, 5, 0, 4, 2, 3, 6, 4, 6, 7, 17, 4, 10, 11, 12, 21, null, null, null, null, null, 14, 8, 12, 5, 15, 8],
+    'DFSK': [0, 2, 2, 8, 11, 13, 18, 2, 1, 5, 16, 9, 9, 4, 13, 16, null, null, null, null, null, 12, 7, 13, 12, 6, 8],
+    'LAMBORGHINI': [0, 3, 1, 0, 1, 2, 4, 4, 7, 8, 10, 3, 5, 5, 1, 5, null, null, null, null, null, 8, 5, 6, 4, 3, 7],
+    'XPENG': [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, null, null, null, null, null, 0, 7, 12, 12, 19, 16],
+    'FERRARI': [10, 5, 6, 3, 1, 7, 2, 0, 3, 0, 4, 2, 3, 5, 3, 1, null, null, null, null, null, 14, 2, 5, 4, 7, 3],
+    'ROLLS-ROYCE': [0, 2, 2, 2, 3, 3, 2, 4, 4, 5, 0, 2, 3, 6, 1, 0, null, null, null, null, null, 7, 5, 0, 3, 0, 1],
+    'BENTLEY': [0, 2, 0, 5, 7, 9, 7, 6, 5, 6, 4, 3, 3, 4, 7, 5, null, null, null, null, null, 2, 3, 5, 3, 0, 3],
+    'BAIC': [5, 2, 2, 4, 5, 0, 7, 7, 2, 3, 4, 7, 7, 6, 4, 2, null, null, null, null, null, 3, 0, 3, 3, 4, 3],
+    'ASTON MARTIN': [0, 0, 0, 2, 1, 2, 5, 1, 1, 2, 3, 0, 3, 0, 1, 2, null, null, null, null, null, 4, 3, 0, 0, 1, 0],
+    'ZEEKR': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, null, null, null, null, null, 12, 18, 11, 15, 18, 15],
   }
 };
 
@@ -2715,7 +2724,7 @@ function drawTrend24Charts(){
     // Use segment color for current brand, palette for others
     const color = b === t24CurrentBrand ? c.fill : TREND_PALETTE[i % TREND_PALETTE.length];
     const _unk = tkUnknown(b);
-    const volData = (MONTHLY_24.brands[b] || new Array(26).fill(0)).map((u,i)=>(u===null||_unk.has(i))?null:u);
+    const volData = (MONTHLY_24.brands[b] || new Array(27).fill(0)).map((u,i)=>(u===null||_unk.has(i))?null:u);
     const shareData = volData.map((u, idx) => u===null ? null : (totals[idx] > 0 ? parseFloat((u/totals[idx]*100).toFixed(3)) : 0));
     const isFocus = b === t24CurrentBrand;
     return {
@@ -3084,62 +3093,100 @@ document.querySelectorAll('.eu-tab[data-eutab="germany"]').forEach(t=>{
 
 
 // ── MOTO DATA ──
-const MOTO_DATA={totals:[1063, 1320, 1658, 1442, 1629, 1838, 2026, 1654, 1944, 1532],prevTotals:[549, 588, 796, 1026, 1277, 1223, 1663, 1486, 1406, 1170],brands:{
-  "CF MOTO":{c:[268, 389, 528, 365, 462, 462, 521, 413, 508, 399],p:[218, 237, 277, 258, 324, 321, 457, 423, 407, 310]},
-  "HONDA":{c:[175, 225, 282, 196, 221, 324, 428, 247, 328, 216],p:[34, 55, 104, 194, 199, 176, 242, 209, 264, 252]},
-  "YAMAHA":{c:[71, 85, 136, 127, 129, 169, 177, 176, 187, 143],p:[61, 42, 69, 89, 105, 160, 194, 219, 153, 100]},
-  "BMW":{c:[45, 27, 43, 107, 110, 128, 117, 85, 71, 56],p:[50, 50, 51, 85, 132, 102, 119, 92, 87, 62]},
-  "PIAGGIO":{c:[47, 55, 100, 82, 58, 122, 74, 62, 80, 66],p:[27, 22, 26, 60, 39, 40, 56, 34, 65, 45]},
-  "KYMCO":{c:[34, 53, 89, 70, 78, 65, 91, 82, 77, 49],p:[7, 5, 10, 36, 119, 58, 47, 65, 35, 19]},
-  "KAWASAKI":{c:[28, 48, 50, 52, 82, 91, 76, 87, 87, 55],p:[14, 33, 40, 47, 52, 80, 85, 66, 70, 50]},
-  "SYM":{c:[28, 55, 30, 73, 100, 56, 66, 66, 54, 106],p:[10, 19, 31, 60, 30, 38, 55, 55, 48, 66]},
-  "VOGE":{c:[56, 48, 52, 27, 46, 42, 38, 44, 60, 60],p:[0, 1, 1, 4, 1, 12, 47, 38, 51, 45]},
-  "KTM":{c:[35, 46, 56, 32, 43, 50, 56, 29, 41, 36],p:[22, 18, 47, 49, 38, 38, 58, 36, 40, 39]},
-  "ALLVIEW":{c:[50, 38, 26, 37, 44, 26, 21, 0, 83, 77],p:[44, 33, 7, 7, 3, 2, 4, 0, 37, 29]},
-  "DAYTONA MOTORS":{c:[72, 53, 41, 50, 33, 22, 25, 21, 24, 28],p:[7, 14, 6, 29, 66, 47, 84, 52, 19, 33]},
-  "APRILIA":{c:[22, 41, 37, 22, 30, 31, 48, 26, 39, 24],p:[20, 15, 19, 22, 19, 28, 37, 42, 36, 36]},
-  "SUZUKI":{c:[9, 21, 29, 31, 24, 33, 33, 40, 50, 39],p:[6, 12, 22, 17, 31, 28, 26, 27, 17, 25]},
-  "ROYAL ENFIELD":{c:[18, 16, 30, 28, 28, 32, 18, 13, 0, 19],p:[11, 7, 12, 17, 19, 9, 17, 18, 0, 9]},
-  "TRIUMPH":{c:[17, 14, 21, 18, 24, 0, 28, 21, 27, 19],p:[2, 4, 9, 17, 22, 0, 28, 22, 30, 23]},
-  "LINHAI":{c:[0, 0, 9, 0, 0, 22, 45, 40, 42, 17],p:[0, 0, 6, 0, 0, 14, 17, 17, 14, 9]},
-  "APEC":{c:[0, 0, 24, 0, 19, 13, 0, 53, 27, 0],p:[0, 0, 21, 0, 17, 15, 0, 19, 2, 0]},
-  "ZNEN":{c:[0, 12, 13, 24, 0, 0, 0, 37, 25, 13],p:[0, 0, 0, 1, 0, 0, 0, 12, 11, 4]},
-  "ZONTES":{c:[0, 0, 0, 10, 19, 16, 0, 17, 27, 9],p:[0, 0, 0, 0, 0, 0, 0, 1, 1, 0]},
-  "RDB":{c:[0, 0, 0, 19, 10, 32, 29, 0, 0, 0],p:[0, 0, 0, 0, 25, 9, 20, 0, 0, 0]},
-  "INDIAN MOTORCYCLE":{c:[8, 6, 9, 14, 12, 14, 19, 0, 0, 0],p:[4, 3, 6, 3, 14, 10, 8, 0, 0, 0]},
-  "BENELLI":{c:[0, 0, 0, 0, 0, 0, 22, 15, 17, 21],p:[0, 0, 0, 0, 0, 0, 14, 13, 15, 10]},
-  "GOES":{c:[0, 16, 0, 0, 0, 14, 14, 14, 15, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "BENDA":{c:[0, 0, 0, 0, 0, 14, 0, 16, 16, 9],p:[0, 0, 0, 0, 0, 5, 0, 4, 4, 1]},
-  "VMOTO":{c:[10, 10, 0, 0, 0, 0, 23, 0, 0, 11],p:[0, 2, 0, 0, 0, 0, 0, 0, 0, 3]},
-  "RELIVE":{c:[9, 17, 13, 0, 13, 0, 0, 0, 0, 0],p:[2, 6, 3, 0, 3, 0, 0, 0, 0, 0]},
-  "SEGWAY":{c:[0, 0, 0, 18, 11, 0, 21, 0, 0, 0],p:[0, 0, 0, 24, 17, 0, 37, 0, 0, 0]},
-  "BRP":{c:[0, 0, 9, 0, 0, 22, 0, 18, 0, 0],p:[0, 0, 7, 0, 0, 22, 0, 22, 0, 0]},
-  "LINKTOUR":{c:[0, 0, 0, 0, 11, 0, 0, 0, 15, 14],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "DUCATI":{c:[0, 0, 11, 10, 0, 0, 15, 0, 0, 0],p:[0, 0, 10, 7, 0, 0, 11, 0, 0, 0]},
-  "REVOLT":{c:[0, 0, 0, 0, 0, 26, 0, 0, 0, 10],p:[0, 0, 0, 0, 0, 3, 0, 0, 0, 0]},
-  "OXWIN":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 36],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "QJMOTOR":{c:[0, 0, 0, 0, 0, 0, 0, 13, 21, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "S.E.P.":{c:[24, 0, 0, 9, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "XEV YOYO":{c:[13, 6, 0, 0, 10, 0, 0, 0, 0, 0],p:[5, 2, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "HUSQVARNA":{c:[0, 13, 11, 0, 0, 0, 0, 0, 0, 0],p:[0, 5, 12, 0, 0, 0, 0, 0, 0, 0]},
-  "BENTU":{c:[0, 0, 0, 0, 0, 0, 0, 0, 23, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "JYMOTO":{c:[0, 0, 0, 0, 0, 0, 21, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "TALARIA":{c:[7, 12, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "JIAJUE":{c:[0, 0, 0, 0, 0, 0, 0, 19, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "RIEJU":{c:[0, 0, 9, 9, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "KEEWAY":{c:[0, 14, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 3, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "VOLTA":{c:[0, 0, 0, 12, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "SHERCO":{c:[0, 0, 0, 0, 12, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 2, 0, 0, 0, 0, 0]},
-  "HARLEY-DAVIDSON":{c:[0, 0, 0, 0, 0, 12, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 6, 0, 0, 0, 0]},
-  "SUPER SOCO":{c:[7, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "SURRON":{c:[5, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[1, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
-  "XEV":{c:[5, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[4, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+const MOTO_DATA={totals:[1063, 1320, 1658, 1442, 1629, 1838, 2026, 1654, 1944, 1532, 1254],prevTotals:[549, 588, 796, 1026, 1277, 1223, 1663, 1486, 1406, 1170, 1120],brands:{
+  "CF MOTO":{c:[268, 389, 528, 365, 462, 462, 521, 413, 508, 399, 324],p:[218, 237, 277, 258, 324, 321, 457, 423, 407, 310, 307]},
+  "HONDA":{c:[175, 225, 282, 196, 221, 324, 428, 247, 328, 216, 172],p:[34, 55, 104, 194, 199, 176, 242, 209, 264, 252, 154]},
+  "YAMAHA":{c:[71, 85, 136, 127, 129, 169, 177, 176, 187, 143, 84],p:[61, 42, 69, 89, 105, 160, 194, 219, 153, 100, 99]},
+  "BMW":{c:[45, 27, 43, 107, 110, 128, 117, 85, 71, 56, 51],p:[50, 50, 51, 85, 132, 102, 119, 92, 87, 62, 33]},
+  "PIAGGIO":{c:[47, 55, 100, 82, 58, 122, 74, 62, 80, 66, 47],p:[27, 22, 26, 60, 39, 40, 56, 34, 65, 45, 60]},
+  "KYMCO":{c:[34, 53, 89, 70, 78, 65, 91, 82, 77, 49, 31],p:[7, 5, 10, 36, 119, 58, 47, 65, 35, 19, 25]},
+  "KAWASAKI":{c:[28, 48, 50, 52, 82, 91, 76, 87, 87, 55, 37],p:[14, 33, 40, 47, 52, 80, 85, 66, 70, 50, 18]},
+  "SYM":{c:[28, 55, 30, 73, 100, 56, 66, 66, 54, 106, 35],p:[10, 19, 31, 60, 30, 38, 55, 55, 48, 66, 63]},
+  "VOGE":{c:[56, 48, 52, 27, 46, 42, 38, 44, 60, 60, 39],p:[0, 1, 1, 4, 1, 12, 47, 38, 51, 45, 48]},
+  "KTM":{c:[35, 46, 56, 32, 43, 50, 56, 29, 41, 36, 33],p:[22, 18, 47, 49, 38, 38, 58, 36, 40, 39, 29]},
+  "ALLVIEW":{c:[50, 38, 26, 37, 44, 26, 21, 0, 83, 77, 71],p:[44, 33, 7, 7, 3, 2, 4, 0, 37, 29, 41]},
+  "DAYTONA MOTORS":{c:[72, 53, 41, 50, 33, 22, 25, 21, 24, 28, 11],p:[7, 14, 6, 29, 66, 47, 84, 52, 19, 33, 19]},
+  "APRILIA":{c:[22, 41, 37, 22, 30, 31, 48, 26, 39, 24, 23],p:[20, 15, 19, 22, 19, 28, 37, 42, 36, 36, 22]},
+  "SUZUKI":{c:[9, 21, 29, 31, 24, 33, 33, 40, 50, 39, 31],p:[6, 12, 22, 17, 31, 28, 26, 27, 17, 25, 7]},
+  "ROYAL ENFIELD":{c:[18, 16, 30, 28, 28, 32, 18, 13, 0, 19, 8],p:[11, 7, 12, 17, 19, 9, 17, 18, 0, 9, 5]},
+  "TRIUMPH":{c:[17, 14, 21, 18, 24, 0, 28, 21, 27, 19, 12],p:[2, 4, 9, 17, 22, 0, 28, 22, 30, 23, 13]},
+  "LINHAI":{c:[0, 0, 9, 0, 0, 22, 45, 40, 42, 17, 8],p:[0, 0, 6, 0, 0, 14, 17, 17, 14, 9, 4]},
+  "APEC":{c:[0, 0, 24, 0, 19, 13, 0, 53, 27, 0, 0],p:[0, 0, 21, 0, 17, 15, 0, 19, 2, 0, 0]},
+  "ZNEN":{c:[0, 12, 13, 24, 0, 0, 0, 37, 25, 13, 11],p:[0, 0, 0, 1, 0, 0, 0, 12, 11, 4, 4]},
+  "ZONTES":{c:[0, 0, 0, 10, 19, 16, 0, 17, 27, 9, 16],p:[0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1]},
+  "RDB":{c:[0, 0, 0, 19, 10, 32, 29, 0, 0, 0, 15],p:[0, 0, 0, 0, 25, 9, 20, 0, 0, 0, 3]},
+  "INDIAN MOTORCYCLE":{c:[8, 6, 9, 14, 12, 14, 19, 0, 0, 0, 7],p:[4, 3, 6, 3, 14, 10, 8, 0, 0, 0, 13]},
+  "BENELLI":{c:[0, 0, 0, 0, 0, 0, 22, 15, 17, 21, 7],p:[0, 0, 0, 0, 0, 0, 14, 13, 15, 10, 9]},
+  "GOES":{c:[0, 16, 0, 0, 0, 14, 14, 14, 15, 0, 8],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "BENDA":{c:[0, 0, 0, 0, 0, 14, 0, 16, 16, 9, 3],p:[0, 0, 0, 0, 0, 5, 0, 4, 4, 1, 5]},
+  "VMOTO":{c:[10, 10, 0, 0, 0, 0, 23, 0, 0, 11, 3],p:[0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 20]},
+  "RELIVE":{c:[9, 17, 13, 0, 13, 0, 0, 0, 0, 0, 4],p:[2, 6, 3, 0, 3, 0, 0, 0, 0, 0, 16]},
+  "SEGWAY":{c:[0, 0, 0, 18, 11, 0, 21, 0, 0, 0, 3],p:[0, 0, 0, 24, 17, 0, 37, 0, 0, 0, 14]},
+  "BRP":{c:[0, 0, 9, 0, 0, 22, 0, 18, 0, 0, 6],p:[0, 0, 7, 0, 0, 22, 0, 22, 0, 0, 4]},
+  "LINKTOUR":{c:[0, 0, 0, 0, 11, 0, 0, 0, 15, 14, 9],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "DUCATI":{c:[0, 0, 11, 10, 0, 0, 15, 0, 0, 0, 4],p:[0, 0, 10, 7, 0, 0, 11, 0, 0, 0, 2]},
+  "REVOLT":{c:[0, 0, 0, 0, 0, 26, 0, 0, 0, 10, 0],p:[0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0]},
+  "OXWIN":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 36, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "QJMOTOR":{c:[0, 0, 0, 0, 0, 0, 0, 13, 21, 0, 13],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "S.E.P.":{c:[24, 0, 0, 9, 0, 0, 0, 0, 0, 0, 2],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "XEV YOYO":{c:[13, 6, 0, 0, 10, 0, 0, 0, 0, 0, 1],p:[5, 2, 0, 0, 0, 0, 0, 0, 0, 0, 14]},
+  "HUSQVARNA":{c:[0, 13, 11, 0, 0, 0, 0, 0, 0, 0, 6],p:[0, 5, 12, 0, 0, 0, 0, 0, 0, 0, 7]},
+  "BENTU":{c:[0, 0, 0, 0, 0, 0, 0, 0, 23, 0, 26],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "JYMOTO":{c:[0, 0, 0, 0, 0, 0, 21, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "TALARIA":{c:[7, 12, 0, 0, 0, 0, 0, 0, 0, 0, 6],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5]},
+  "JIAJUE":{c:[0, 0, 0, 0, 0, 0, 0, 19, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "RIEJU":{c:[0, 0, 9, 9, 0, 0, 0, 0, 0, 0, 3],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "KEEWAY":{c:[0, 14, 0, 0, 0, 0, 0, 0, 0, 0, 10],p:[0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "VOLTA":{c:[0, 0, 0, 12, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "SHERCO":{c:[0, 0, 0, 0, 12, 0, 0, 0, 0, 0, 2],p:[0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 3]},
+  "HARLEY-DAVIDSON":{c:[0, 0, 0, 0, 0, 12, 0, 0, 0, 0, 5],p:[0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 4]},
+  "SUPER SOCO":{c:[7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "SURRON":{c:[5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4],p:[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]},
+  "XEV":{c:[5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3],p:[4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3]},
+  "MV AGUSTA":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 17],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3]},
+  "STARK":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]},
+  "BARTON MOTORS":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]},
+  "MOTO GUZZI":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4]},
+  "LONGJIA":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "FANTIC MOTOR":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "GASGAS":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "MORBIDELLI":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "GUSITE":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "CENNTRO":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4]},
+  "BETA":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]},
+  "YAMASAKI":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "ITALJET":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "AVANTIER":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "TNT MOTOR":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "E RIDE PRO":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "ENGTIAN":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "CARVER":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "ZHIDOU":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "ASKOLL":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "VICTORY MOTORCYCLE":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "MIKILON":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "MBP":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "EVOTOOLS":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "BAW":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]},
+  "NIU":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3]},
+  "BONTU":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]},
+  "TODAY SUNSHINE":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]},
+  "MOTO MORINI":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]},
+  "JINPENG":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]},
+  "KOVE":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "CN MOTO":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "LEXMOTO":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "YATIAN":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "WXEVERBRIGHT, EVERBRIGHT, VITALE":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "MITT":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "LVTONG":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+  "CNBODE MOTO":{c:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],p:[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]}
 }};
 
 // ═══════════════════════════════════════════════════════════════════════════
 // MOTO MODE — separate dataset, same layout (Car | Moto switch)
 // ═══════════════════════════════════════════════════════════════════════════
-const MOTO_MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct'];
+const MOTO_MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov'];
 const _sum=a=>a.reduce((x,y)=>x+y,0);
 const MOTO_PREMIUM=['BMW','KTM','HUSQVARNA','TRIUMPH','APRILIA','INDIAN MOTORCYCLE'];
 const MOTO_LUXURY=['DUCATI','HARLEY-DAVIDSON'];
@@ -3156,14 +3203,14 @@ const MOTO_STORE={
     2026:{total:MOTO_YTD26,brands:MOTO_BRANDS.map(b=>({b,u:_sum(MOTO_DATA.brands[b].c),cat:motoCat(b)})).filter(d=>d.u>0).sort((a,b)=>b.u-a.u)}
   },
   JUL25_YTD:{total:MOTO_YTD25,brands:MOTO_BRANDS.map(b=>({b,u:_sum(MOTO_DATA.brands[b].p)})).filter(d=>d.u>0).sort((a,b)=>b.u-a.u)},
-  PERIOD_META:{2026:{total:MOTO_YTD26,label:'Jan–Oct 2026',hasPrev:true,prevLabel:'Jan–Oct 2025',prevTotal:MOTO_YTD25,prevSrc:'jul25'}},
+  PERIOD_META:{2026:{total:MOTO_YTD26,label:'Jan–Nov 2026',hasPrev:true,prevLabel:'Jan–Nov 2025',prevTotal:MOTO_YTD25,prevSrc:'jul25'}},
   TOP35:[],
   BRAND_ORIGINS:{Japanese:MOTO_JP,European:MOTO_EU,Other:MOTO_BRANDS.filter(b=>!MOTO_JP.includes(b)&&!MOTO_EU.includes(b))},
   BRAND_GROUPS:{},
   ALL_BRANDS_LIST:[...MOTO_BRANDS].sort(),
   CUST_PERIODS:[
-    {key:'2025',label:'Jan–Oct 2025',mktTotal:MOTO_YTD25,src:'jul25'},
-    {key:'ytd', label:'Jan–Oct 2026',mktTotal:MOTO_YTD26,src:2026},
+    {key:'2025',label:'Jan–Nov 2025',mktTotal:MOTO_YTD25,src:'jul25'},
+    {key:'ytd', label:'Jan–Nov 2026',mktTotal:MOTO_YTD26,src:2026},
   ],
 };
 const CAR_STORE={RAW,JUL25_YTD,PERIOD_META,TOP35,BRAND_ORIGINS,BRAND_GROUPS,ALL_BRANDS_LIST,CUST_PERIODS};
@@ -3225,10 +3272,10 @@ function setMode(mode){
 
   document.title=M?'Romania Motorcycle Registrations 2025–2026':_ORIG.title;
   document.getElementById('appTitle').textContent=M?'Romania New Motorcycle Registrations':_ORIG.h1;
-  document.getElementById('appSub').textContent=M?'Top 25 brands per month · Jan–Oct 2026 vs Jan–Oct 2025':_ORIG.sub;
+  document.getElementById('appSub').textContent=M?'Top 25 brands per month · Jan–Nov 2026 vs Jan–Nov 2025':_ORIG.sub;
   document.getElementById('rankTitle').childNodes[0].nodeValue=M?'Brands (top 25 each month) ':_ORIG.rank;
-  document.getElementById('trendTitle').textContent=M?'Monthly units — top 8 brands (Jan–Oct 2026)':_ORIG.trend;
-  document.getElementById('miniTitle').innerHTML=M?'Jan–Oct 2025 vs 2026 per brand <span>click any row to see brand details</span>':_ORIG.mini;
+  document.getElementById('trendTitle').textContent=M?'Monthly units — top 8 brands (Jan–Nov 2026)':_ORIG.trend;
+  document.getElementById('miniTitle').innerHTML=M?'Jan–Nov 2025 vs 2026 per brand <span>click any row to see brand details</span>':_ORIG.mini;
   const note=document.getElementById('modeNote');
   note.style.display=M?'block':'none';
   render();
@@ -3300,8 +3347,8 @@ function openBrandMoto(brand){
   const chg=y25>0?((y26-y25)/y25*100):null;
   const s26=(y26/MOTO_YTD26*100).toFixed(2), s25=(y25/MOTO_YTD25*100).toFixed(2);
   document.getElementById('mpKrow').innerHTML=`
-    <div class="kpi"><div class="kpi-lbl">Jan–Oct 2026</div><div class="kpi-val">${y26.toLocaleString()}</div><div class="kpi-sub">${s26}% share</div></div>
-    <div class="kpi"><div class="kpi-lbl">Jan–Oct 2025</div><div class="kpi-val">${y25.toLocaleString()}</div><div class="kpi-sub">${s25}% share</div></div>
+    <div class="kpi"><div class="kpi-lbl">Jan–Nov 2026</div><div class="kpi-val">${y26.toLocaleString()}</div><div class="kpi-sub">${s26}% share</div></div>
+    <div class="kpi"><div class="kpi-lbl">Jan–Nov 2025</div><div class="kpi-val">${y25.toLocaleString()}</div><div class="kpi-sub">${s25}% share</div></div>
     <div class="kpi"><div class="kpi-lbl">Change</div><div class="kpi-val" style="font-size:16px">${chg!==null?(chg>=0?'+':'')+chg.toFixed(1)+'%':'new'}</div><div class="kpi-sub">${(y26-y25>=0?'+':'')+(y26-y25).toLocaleString()} units</div></div>
     <div class="kpi"><div class="kpi-lbl">Rank</div><div class="kpi-val" style="font-size:16px">#${r26||'—'}</div><div class="kpi-sub">was #${r25||'—'} (same period 2025)</div></div>`;
   // monthly table
@@ -3312,17 +3359,17 @@ function openBrandMoto(brand){
     const sh=MOTO_DATA.totals[i]>0?(cu/MOTO_DATA.totals[i]*100).toFixed(2)+'%':'—';
     return `<tr><td>${m}</td><td>${pr.toLocaleString()}</td><td>${cu.toLocaleString()}</td><td>${chHtml}</td><td>${sh}</td></tr>`;
   }).join('');
-  document.getElementById('mpTable').innerHTML=`<thead><tr><th>Month</th><th>2025</th><th>2026</th><th>Change</th><th>2026 share</th></tr></thead><tbody>${rows}<tr class="hl"><td>Jan–Oct</td><td>${y25.toLocaleString()}</td><td>${y26.toLocaleString()}</td><td>${chg!==null?`<span class="delta ${chg>=0?'up':'down'}">${chg>=0?'+':''}${chg.toFixed(0)}%</span>`:'—'}</td><td>${s26}%</td></tr></tbody>`;
+  document.getElementById('mpTable').innerHTML=`<thead><tr><th>Month</th><th>2025</th><th>2026</th><th>Change</th><th>2026 share</th></tr></thead><tbody>${rows}<tr class="hl"><td>Jan–Nov</td><td>${y25.toLocaleString()}</td><td>${y26.toLocaleString()}</td><td>${chg!==null?`<span class="delta ${chg>=0?'up':'down'}">${chg>=0?'+':''}${chg.toFixed(0)}%</span>`:'—'}</td><td>${s26}%</td></tr></tbody>`;
   // competitors
   const rivals=motoCompetitors(brand,5);
-  document.getElementById('mpRivalsTitle').textContent=`Direct competitors (${cat}) — closest by Jan–Oct 2026 units`;
+  document.getElementById('mpRivalsTitle').textContent=`Direct competitors (${cat}) — closest by Jan–Nov 2026 units`;
   document.getElementById('mpComp').innerHTML=rivals.length?rivals.map(rb=>{
     const rc=CAT[motoCat(rb)], ru=_sum(MOTO_DATA.brands[rb].c), rp=_sum(MOTO_DATA.brands[rb].p);
     const rd=rp>0?((ru-rp)/rp*100).toFixed(0):null;
     return `<div class="comp-card" onclick="openBrand('${rb}')">
       <div class="cc-top"><div class="seg-dot" style="background:${rc.fill};width:14px;height:14px;font-size:8px">${rc.letter}</div><div class="cc-name">${rb}</div></div>
       <div class="cc-units">${ru.toLocaleString()}</div>
-      <div class="cc-share">${(ru/MOTO_YTD26*100).toFixed(2)}% share Jan–Oct 2026</div>
+      <div class="cc-share">${(ru/MOTO_YTD26*100).toFixed(2)}% share Jan–Nov 2026</div>
       ${rd!==null?`<div class="cc-delta delta ${rd>=0?'up':'down'}">${rd>=0?'+':''}${rd}% vs 2025</div>`:''}
     </div>`;}).join(''):'<div class="nores">No other brands in this segment.</div>';
   mtBrand=brand; mtActive=new Set([brand,...motoCompetitors(brand,4)]);
@@ -3461,10 +3508,10 @@ function tkCar(b){
   if(!s){const [tag,cls]=tkTag(getU('jul25',b),y26); return {tag,cls,lines:[tkYtd(b)],note:'Monthly history is not available for this brand.'};}
   const L=M.labels, T=M.totals, n=s.length, unk=tkUnknown(b);
   const v=i=>unk.has(i)||s[i]===null?0:s[i];
-  let prev12=0; for(let i=2;i<=13;i++) prev12+=v(i);
-  const last12=v(14)+v(15)+y26, total=prev12+last12;
+  let prev12=0; for(let i=3;i<=14;i++) prev12+=v(i);
+  const last12=v(15)+y26, total=prev12+last12;
   const chinese=TK_CAR_CHINESE.includes(b);
-  const known=[]; for(let i=2;i<n;i++) if(!unk.has(i)&&s[i]!==null) known.push(i);
+  const known=[]; for(let i=3;i<n;i++) if(!unk.has(i)&&s[i]!==null) known.push(i);
   const bi=known.reduce((a,i)=>s[i]>=s[a]?i:a,known[0]);
   const wi=known.reduce((a,i)=>s[i]<s[a]?i:a,known[0]);
   const zeros=known.filter(i=>s[i]===0).length;
@@ -3472,7 +3519,7 @@ function tkCar(b){
   const y25=getU('jul25',b), yp=y25>0?(y26/y25-1)*100:null, lp=prev12>0?(last12/prev12-1)*100:null;
   const mixed=total>=50&&yp!==null&&lp!==null&&((Math.abs(yp)>=10&&Math.abs(lp)>=10&&(yp>0)!==(lp>0))||(tag==='Stable'&&Math.abs(yp)>=20));
   if(mixed){tag='Mixed';cls='neutral';}
-  const lines=[], win=`${tkAbb(L[2])} – ${tkAbb(L[n-1])}`;
+  const lines=[], win=`${tkAbb(L[3])} – ${tkAbb(L[n-1])}`;
   if(total<50) lines.push(`Low-volume brand: ${tkF(total)} registrations in the last 24 months (${win}).`);
   else lines.push(`Last 24 months (${win}): ${tkF(total)} registrations, avg ${tkF(total/24)}/month. The latest 12 months: ${tkGrowth(prev12,last12,'the previous 12 months','in the previous 12 months')}.`);
   if(s[bi]>0){
@@ -3497,11 +3544,11 @@ function tkMoto(b){
   const [tag,cls]=tot<30?['Low volume','neutral']:tkTag(y25,y26);
   const bi=v.reduce((a,x,i)=>x>=v[a]?i:a,0), wi=v.reduce((a,x,i)=>x<v[a]?i:a,0);
   const lines=[];
-  lines.push(tot<30?`Low-volume brand: ${tkF(tot)} registrations between ${tkAbb(L[0])} and ${tkAbb(L[19])}.`
-                   :`${tkAbb(L[0])} – ${tkAbb(L[19])} (20 months): ${tkF(tot)} registrations, avg ${tkF(tot/20)}/month.`);
+  lines.push(tot<30?`Low-volume brand: ${tkF(tot)} registrations between ${tkAbb(L[0])} and ${tkAbb(L[L.length-1])}.`
+                   :`${tkAbb(L[0])} – ${tkAbb(L[L.length-1])} (${L.length} months): ${tkF(tot)} registrations, avg ${tkF(tot/L.length)}/month.`);
   if(v[bi]>0){
     let t=`Best month: ${tkMonth(L[bi])} with ${tkF(v[bi])} units (${(v[bi]/T[bi]*100).toFixed(1)}% of that month's top-25 total).`;
-    if(listed===20&&bi!==wi) t+=` Weakest: ${tkMonth(L[wi])} with ${tkF(v[wi])}.`;
+    if(listed===L.length&&bi!==wi) t+=` Weakest: ${tkMonth(L[wi])} with ${tkF(v[wi])}.`;
     lines.push(t);
   }
   lines.push(tkYtd(b));
@@ -3516,7 +3563,7 @@ function tkMoto(b){
       lines.push(t+'.');
     }
   }
-  return {tag,cls,lines,note:listed<20?`Listed in the monthly top-25 report in ${listed} of 20 months; months where the brand was not listed are not counted.`:''};
+  return {tag,cls,lines,note:listed<L.length?`Listed in the monthly top-25 report in ${listed} of ${L.length} months; months where the brand was not listed are not counted.`:''};
 }
 function renderTakeaways(brand){
   const moto=state.mode==='moto';
